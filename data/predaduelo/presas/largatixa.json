@@ -1,0 +1,12 @@
+{
+    "name": "Largatixa",
+    "events": ["seca"],
+    "predators": [
+        "Formiga-correição"
+    ],
+    "tips": [
+        "Pequena e rápida, mas há predadores que atacam em número tão grande que velocidade não resolve nada.",
+        "Perde o rabo para escapar de um, mas não adianta contra predadores que chegam de todos os lados ao mesmo tempo."
+    ],
+    "poison": true
+}

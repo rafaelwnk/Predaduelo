@@ -1,0 +1,12 @@
+{
+    "name": "Javali",
+    "events": ["seca"],
+    "predators": [
+        "Crocodilo-do-nilo",
+        "Lobo-cinzento"
+    ],
+    "tips": [
+        "Agressivo e com presas afiadas, mas caçadores que agem em bando esperam o momento certo e não deixam chance.",
+        "Fareja o perigo de longe. Mas ao se abaixar no rio, qualquer indivíduo pode ser puxado para dentro em fração de segundo."
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "name": "Aranha-golias",
+    "events": [
+        "noite",
+        "seca"
+    ],
+    "hunt": "solo",
+    "overview": "A maior aranha do mundo. Caca a noite, surpreende qualquer criatura que ouse cruzar seu caminho no chao da floresta.",
+    "curiosities": [
+        "Lança pelos urticantes do abdômen contra ameaças, causando irritação respiratória, defesa que a maioria das aranhas não possui.",
+        "Escala árvores para atacar ninhos e devorar filhotes, além de caçar roedores, répteis e anfíbios na floresta amazônica.",
+        "Emite um chiado audível como sinal de alerta antes de atacar, usando órgãos estriduladores no abdômen."
+    ]
+}

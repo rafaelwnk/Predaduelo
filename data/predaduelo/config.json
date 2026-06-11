@@ -1,0 +1,51 @@
+{
+  "tutorial": "DD:5D:9D:1E",
+  "predators": [
+    { "uuid": "45:FB:9B:1E", "fileId": "lobo-cinzento" },
+    { "uuid": "AB:9E:9C:1E", "fileId": "onca-pintada" },
+    { "uuid": "0D:FA:9C:1E", "fileId": "coruja-das-torres" },
+    { "uuid": "82:96:9C:1E", "fileId": "crocodilo-do-nilo" },
+    { "uuid": "15:01:9C:1E", "fileId": "cobra-real" },
+    { "uuid": "EC:87:9C:1E", "fileId": "tubarao-branco" },
+    { "uuid": "E9:2E:9C:1E", "fileId": "orca" },
+    { "uuid": "A5:98:9C:1E", "fileId": "formiga-correicao" },
+    { "uuid": "3A:91:9C:1E", "fileId": "aranha-golias" }
+  ],
+  "preys": [
+    { "id": 0, "fileId": "tamandua-bandeira" },
+    { "id": 1, "fileId": "atum" },
+    { "id": 2, "fileId": "foca" },
+    { "id": 3, "fileId": "bagre" },
+    { "id": 4, "fileId": "gamba" },
+    { "id": 5, "fileId": "grilo" },
+    { "id": 6, "fileId": "javali" },
+    { "id": 7, "fileId": "lagarto" },
+    { "id": 8, "fileId": "largatixa" },
+    { "id": 9, "fileId": "morcego" },
+    { "id": 10, "fileId": "sapo" },
+    { "id": 11, "fileId": "tartaruga" },
+    { "id": 12, "fileId": "zebra" },
+    { "id": 13, "fileId": "alce" },
+    { "id": 14, "fileId": "avestruz" },
+    { "id": 15, "fileId": "barata" },
+    { "id": 16, "fileId": "minhoca" },
+    { "id": 17, "fileId": "rena" },
+    { "id": 18, "fileId": "cervo" },
+    { "id": 19, "fileId": "bisao" },
+    { "id": 20, "fileId": "capivara" },
+    { "id": 21, "fileId": "coelho" },
+    { "id": 22, "fileId": "cobra" },
+    { "id": 23, "fileId": "rato" },
+    { "id": 24, "fileId": "cachalote" },
+    { "id": 25, "fileId": "salmao" },
+    { "id": 26, "fileId": "vespa" },
+    { "id": 27, "fileId": "aranha" },
+    { "id": 28, "fileId": "tubarao" }
+  ],
+  "events": [
+    { "name": "default",    "background": "default.jpg" },
+    { "name": "noite",     "background": "noite.jpg" },
+    { "name": "inundacao", "background": "inundacao.jpg" },
+    { "name": "seca",      "background": "seca.jpg" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+    "name": "Crocodilo-do-nilo",
+    "events": ["seca", "inundacao"],
+    "hunt": "solo",
+    "overview": "Um dos maiores predadores da África. Impassível e paciente, espera horas completamente imóvel antes de desferir um ataque fulminante.",
+    "curiosities": [
+        "O sexo dos filhotes é determinado pela temperatura do ninho, não pela genética, com machos nascendo apenas numa faixa estreita.",
+        "Pode ficar submerso por até duas horas em apneia e nada a 35 km/h, tornando a emboscada aquática quase inescapável.",
+        "Executa o rolo da morte cooperativamente com outros crocodilos, usando uns aos outros como alavanca para rasgar presas maiores."
+    ]
+}

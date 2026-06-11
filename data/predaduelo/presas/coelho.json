@@ -1,0 +1,11 @@
+{
+    "name": "Coelho",
+    "events": ["seca"],
+    "predators": [
+        "Coruja-das-torres"
+    ],
+    "tips": [
+        "Rápido e atento, mas em campo aberto à noite fica exposto a predadores que enxergam no escuro e mergulham em silêncio.",
+        "Suas orelhas captam qualquer som, mas predadores que voam sem fazer barulho chegam antes de qualquer reação."
+    ]
+}

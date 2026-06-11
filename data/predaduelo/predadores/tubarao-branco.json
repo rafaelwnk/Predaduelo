@@ -1,0 +1,11 @@
+{
+    "name": "Tubarão-branco",
+    "events": ["inundacao"],
+    "hunt": "solo",
+    "overview": "O maior peixe predador do planeta. Detecta uma gota de sangue a quilômetros de distância e ataca com velocidade que não dá tempo de reação.",
+    "curiosities": [
+        "Detecta campos elétricos de até 0,005 microvolts, capaz de sentir os batimentos cardíacos de presas escondidas no fundo.",
+        "Filhotes se alimentam de ovos não fertilizados e possivelmente dos próprios irmãos ainda dentro do útero da mãe.",
+        "Apesar da reputação, ataca humanos geralmente por curiosidade ou confusão com focas, recuando após a primeira mordida."
+    ]
+}

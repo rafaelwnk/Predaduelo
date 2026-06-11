@@ -1,0 +1,13 @@
+{
+    "name": "Sapo",
+    "events": ["seca", "noite"],
+    "predators": [
+        "Aranha-golias",
+        "Crocodilo-do-nilo"
+    ],
+    "tips": [
+        "Coaxa perto da água ao anoitecer. Animais que ficam semiflutuantes e imóveis por horas o aguardam nas margens.",
+        "Ativo à noite perto da lama. Predadores que sentem vibração no solo o localizam antes que perceba o perigo."
+    ],
+    "poison": true
+}

@@ -1,0 +1,11 @@
+{
+    "name": "Rena",
+    "events": ["seca"],
+    "predators": [
+        "Lobo-cinzento"
+    ],
+    "tips": [
+        "Migra em grandes grupos por terrenos abertos e frios. Predadores que caçam em bando escolhem os mais fracos da fila.",
+        "Resiste ao frio, mas no inverno fica lenta e previsível. Grupos de caçadores coordenados esperam exatamente por isso."
+    ]
+}

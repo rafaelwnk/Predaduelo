@@ -1,0 +1,12 @@
+{
+    "name": "Barata",
+    "events": ["noite", "seca"],
+    "predators": [
+        "Aranha-golias",
+        "Formiga-correição" 
+    ],
+    "tips": [
+        "Escapa por frestas, mas predadores que esperam imóveis no escuro e sentem vibração no chão a encontram mesmo assim.",
+        "Rápida e resistente, mas inútil contra quem avança aos milhares sem parar."
+    ]
+}

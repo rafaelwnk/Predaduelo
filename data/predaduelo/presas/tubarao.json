@@ -1,0 +1,11 @@
+{
+    "name": "Tubarão",
+    "events": ["inundacao"],
+    "predators": [
+        "Orca"
+    ],
+    "tips": [
+        "Predador temido, mas não está no topo da cadeia. Caçadores que agem em grupo conseguem isolá-lo e controlá-lo.",
+        "Rápido e agressivo, mas predadores altamente inteligentes que caçam em conjunto conhecem seus pontos cegos."
+    ]
+}

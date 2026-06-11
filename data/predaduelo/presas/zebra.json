@@ -1,0 +1,11 @@
+{
+    "name": "Zebra",
+    "events": ["seca"],
+    "predators": [
+        "Crocodilo-do-nilo"
+    ],
+    "tips": [
+        "As listras confundem predadores na corrida. Mas na travessia de rios, velocidade não adianta nada contra o que espera embaixo.",
+        "Visão ampla e corrida veloz não ajudam na hora de beber. Um predador imóvel debaixo da água espera horas pelo momento certo."
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "name": "Salmão",
+    "events": ["inundacao"],
+    "predators": [
+        "Orca",
+        "Tubarão-branco"
+    ],
+    "tips": [
+        "Nada em cardumes e sobe correntezas. Predadores que caçam em grupo o cercam antes que encontre rota de fuga.",
+        "Veloz na água, mas predadores solitários de grande porte surgem das profundezas sem aviso."
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "name": "Lagarto",
+    "events": ["seca"],
+    "predators": [
+        "Cobra-real"
+    ],
+    "tips": [
+        "Depende do calor para se mover bem. Nas horas frias fica lento e vulnerável a predadores que rastejam sem depender da temperatura.",
+        "Tenta fugir, mas poucos escapam de um predador que rasteja rente ao chão, flexível o bastante para seguir qualquer trilha."
+    ],
+    "poison": true
+}

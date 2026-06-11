@@ -1,0 +1,11 @@
+{
+    "name": "Avestruz",
+    "events": ["seca"],
+    "predators": [
+        "Crocodilo-do-nilo"
+    ],
+    "tips": [
+        "Não voa, mas é veloz em campo aberto. Seu perigo real está nas fontes de água, onde predadores pacientes ficam à espreita.",
+        "Enxerga longe e detecta ameaças cedo. Mesmo assim, animais que ficam imóveis por horas perto da água conseguem surpreendê-lo."
+    ]
+}

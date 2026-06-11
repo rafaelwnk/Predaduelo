@@ -1,0 +1,11 @@
+{
+    "name": "Bisão",
+    "events": ["seca"],
+    "predators": [
+        "Lobo-cinzento"
+    ],
+    "tips": [
+        "Enorme e de manada, mas velhos e doentes ficam para trás. Predadores que caçam em grupo exploram exatamente isso.",
+        "Corre pesado e cansa rápido. Quem caça em bando coordena o ataque para esgotar a presa antes de agir."
+    ]
+}

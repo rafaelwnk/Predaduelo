@@ -1,0 +1,11 @@
+{
+    "name": "Orca",
+    "events": ["inundacao"],
+    "hunt": "bando",
+    "overview": "O maior predador dos oceanos. Inteligente, coordenada e sem predadores naturais, a orca domina qualquer ambiente aquático que habita.",
+    "curiosities": [
+        "Cada grupo tem um dialeto vocal único que pode permanecer o mesmo por até seis gerações, passado como uma tradição.",
+        "Fêmeas vivem em média 63 anos e param de se reproduzir aos 40, passando décadas ensinando os filhotes a caçar.",
+        "Caça em grupo usando comportamento coordenado e comunicação, chegando a derrubar baleias maiores que ela própria."
+    ]
+}

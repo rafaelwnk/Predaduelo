@@ -1,0 +1,11 @@
+{
+    "name": "Grilo",
+    "events": ["seca", "noite"],
+    "predators": [
+        "Aranha-golias"
+    ],
+    "tips": [
+        "Seu canto noturno revela onde está. Predadores que sentem vibração no chão usam esse sinal para chegar até ele no escuro.",
+        "Tenta saltar e se esconder na vegetação. Mas predadores grandes que aguardam imóveis no chão reagem mais rápido que o salto."
+    ]
+}

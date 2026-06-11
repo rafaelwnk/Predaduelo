@@ -1,0 +1,12 @@
+{
+    "name": "Vespa",
+    "events": ["seca"],
+    "predators": [
+        "Formiga-correição"
+    ],
+    "tips": [
+        "Ferroada poderosa, mas inútil contra predadores que chegam em número tão grande que não há como atacar todos.",
+        "Defende o ninho com violência, mas predadores que atacam em coluna imparável não recuam por algumas ferroadas."
+    ],
+    "poison": true
+}

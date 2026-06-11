@@ -1,0 +1,11 @@
+{
+    "name": "Atum",
+    "events": ["inundacao"],
+    "predators": [
+        "Tubarão-branco"
+    ],
+    "tips": [
+        "Veloz e ágil em cardumes no mar aberto. Mas há predadores que surgem de baixo em alta velocidade, sem dar chance de reação.",
+        "Migra por longas distâncias no oceano. Predadores solitários de corpo poderoso o interceptam vindo das profundezas."
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "name": "Tartaruga",
+    "events": ["inundacao"],
+    "predators": [
+        "Onça-pintada",
+        "Tubarão-branco",
+        "Crocodilo-do-nilo"
+    ],
+    "tips": [
+        "O casco protege de muitos, mas predadores com força bruta nas mandíbulas ou garras superam essa defesa com facilidade.",
+        "Lenta e vulnerável ao colocar ovos na areia. Predadores fortes que dominam terra e água aproveitam esse momento.",
+        "Divide o mesmo rio com predadores que arrastam tudo para dentro em fração de segundo."
+    ]
+}

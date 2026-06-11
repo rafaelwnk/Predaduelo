@@ -1,0 +1,11 @@
+{
+    "name": "Cachalote",
+    "events": ["inundacao"],
+    "predators": [
+        "Orca"
+    ],
+    "tips": [
+        "Um dos maiores seres do oceano, mas não está seguro. Predadores que caçam em grupo coordenado conseguem isolá-lo.",
+        "Mergulha fundo e fica submerso por horas. Mesmo assim, na superfície enfrenta caçadores que agem em conjunto."
+    ]
+}

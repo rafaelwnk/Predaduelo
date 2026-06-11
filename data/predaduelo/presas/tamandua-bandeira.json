@@ -1,0 +1,11 @@
+{
+    "name": "Tamanduá-bandeira",
+    "events": ["seca", "noite"],
+    "predators": [
+        "Onça-pintada"
+    ],
+    "tips": [
+        "Vagueia pelo cerrado distraído fareijando o chão. Predadores que atacam com peso e garras o pegam antes de reagir.",
+        "Prefere fugir a lutar. Mas no cerrado aberto, felinos ágeis e pesados do continente o alcançam antes que escape."
+    ]
+}

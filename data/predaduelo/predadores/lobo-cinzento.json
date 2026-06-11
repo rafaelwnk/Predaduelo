@@ -1,0 +1,11 @@
+{
+    "name": "Lobo-cinzento",
+    "events": ["noite", "seca"],
+    "hunt": "bando",
+    "overview": "Caçador de resistência e estratégia, o lobo não depende da velocidade, mas da coordenação da alcateia para derrubar presas maiores.",
+    "curiosities": [
+        "É o ancestral de todas as raças de cães domésticos, tendo sido domesticado ao menos duas vezes na história da humanidade.",
+        "Filhotes nascem cegos e surdos, mas precisam estar prontos para caçar com a alcateia antes do primeiro inverno.",
+        "Sua alcateia pode cobrir até 200 km em um único dia, mantendo uma velocidade de cruzeiro de 8 km/h por horas."
+    ]
+}

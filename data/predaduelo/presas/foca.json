@@ -1,0 +1,12 @@
+{
+    "name": "Foca",
+    "events": ["inundacao"],
+    "predators": [
+        "Orca",
+        "Tubarão-branco"
+    ],
+    "tips": [
+        "Feroz sozinho, ineficaz contra quem coordena o bote em grupo e explora seus ângulos cegos.",
+        "Vive em colônias costeiras. No mar, caçadores que se aproximam em silêncio por baixo da superfície são sua maior ameaça."
+    ]
+}

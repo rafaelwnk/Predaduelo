@@ -1,0 +1,11 @@
+{
+    "name": "Onça-pintada",
+    "events": ["noite", "seca", "inundacao"],
+    "hunt": "solo",
+    "overview": "O maior felino das Américas. Não persegue, embosca. Sua mordida atravessa crânios e carapaças, tornando-o letal em qualquer ambiente.",
+    "curiosities": [
+        "Sua mordida é tão poderosa que perfura crânios e carapaças de tartaruga, permitindo caçar mais de 85 espécies diferentes.",
+        "Ao contrário dos outros grandes felinos, é excelente nadadora e busca ativamente habitats próximos a rios e lagos.",
+        "Caçadores imitam o chamado do macho com uma cabaça oca para atraí-la, aproveitando sua comunicação vocal territorial."
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "name": "Morcego",
+    "events": ["seca", "noite"],
+    "predators": [
+        "Coruja-das-torres"
+    ],
+    "tips": [
+        "Voa guiado por ecos, mas ao pousar para descansar fica exposto a predadores aéreos que sabem onde procurá-lo.",
+        "Sai em bando ao anoitecer. Predadores silenciosos que voam no escuro aproveitam a confusão para capturar os mais lentos."
+    ],
+    "poison": true
+}

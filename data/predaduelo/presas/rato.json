@@ -1,0 +1,14 @@
+{
+    "name": "Rato",
+    "events": ["noite", "seca"],
+    "predators": [
+        "Coruja-das-torres",
+        "Cobra-real",
+        "Aranha-golias"
+    ],
+    "tips": [
+        "Circula à noite por campo aberto. Predadores que enxergam no escuro e mergulham em silêncio o pegam desprevenido.",
+        "Se esconde em frestas e buracos, mas predadores que rastejam e cabem nos mesmos espaços o seguem sem dificuldade.",
+        "Rápido, mas predadores que sentem vibração no chão o rastreiam mesmo quando está parado no escuro."
+    ]
+}

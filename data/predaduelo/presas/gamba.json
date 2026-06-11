@@ -1,0 +1,12 @@
+{
+    "name": "Gambá",
+    "events": ["seca", "noite"],
+    "predators": [
+        "Coruja-das-torres"
+    ],
+    "tips": [
+        "Finge de morto e solta odor forte, mas há predadores que caçam guiados só pelo som e não se deixam enganar por cheiro.",
+        "Circula à noite por áreas abertas. Predadores silenciosos que enxergam do alto e mergulham sem fazer barulho o surpreendem."
+    ],
+    "poison": true
+}

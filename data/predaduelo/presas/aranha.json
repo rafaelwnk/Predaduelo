@@ -1,0 +1,11 @@
+{
+    "name": "Aranha",
+    "events": ["seca"],
+    "predators": [
+        "Formiga-correição"
+    ],
+    "tips": [
+        "Poderosa, mas incapaz de escapar quando o chão inteiro se move em sua direção aos milhares.",
+        "Tece teias e espera no escuro, mas predadores que atacam em coluna imparável não dão tempo de reação."
+    ]
+}

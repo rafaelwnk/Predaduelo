@@ -1,0 +1,12 @@
+{
+    "name": "Cervo",
+    "events": ["seca"],
+    "predators": [
+        "Lobo-cinzento",
+        "Onça-pintada"
+    ],
+    "tips": [
+        "Veloz e atento, mas predadores que caçam em bando conseguem cansar e cercar mesmo os mais ágeis.",
+        "Vive em áreas de floresta aberta. Predadores solitários e silenciosos o emboscam antes que possa reagir."
+    ]
+}

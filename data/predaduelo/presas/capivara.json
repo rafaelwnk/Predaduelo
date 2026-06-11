@@ -1,0 +1,11 @@
+{
+    "name": "Capivara",
+    "events": ["noite", "seca"],
+    "predators": [
+        "Onça-pintada"
+    ],
+    "tips": [
+        "Semi-aquática e vive em grupos, mas à noite na beira da água fica exposta a predadores solitários e silenciosos.",
+        "Nada bem, mas predadores ágeis que dominam tanto a terra quanto a margem do rio a alcançam antes que escape."
+    ]
+}

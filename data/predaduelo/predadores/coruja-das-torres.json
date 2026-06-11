@@ -1,0 +1,11 @@
+{
+    "name": "Coruja-das-torres",
+    "events": ["noite", "seca"],
+    "hunt": "solo",
+    "overview": "Silenciosa e letal. Suas penas especiais eliminam o ruído do voo, tornando-a completamente indetectável para qualquer presa noturna.",
+    "curiosities": [
+        "Tem a audição mais precisa já testada em qualquer animal, capaz de capturar presas escondidas sob neve ou vegetação.",
+        "Ao contrário de outras aves, não acumula gordura corporal como reserva, tornando invernos rigorosos frequentemente fatais.",
+        "Pode botar até 18 ovos por ninhada e, em anos de fartura, chega a criar três ninhadas no mesmo ano."
+    ]
+}

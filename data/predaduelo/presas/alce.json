@@ -1,0 +1,11 @@
+{
+    "name": "Alce",
+    "events": ["seca"],
+    "predators": [
+        "Lobo-cinzento"
+    ],
+    "tips": [
+        "Enorme, mas não invencível. Seu predador espera o momento certo e ataca em bando, nunca sozinho.",
+        "Filhotes e doentes são os primeiros alvos. Predador terrestre que caça em grupo e domina florestas frias."
+    ]
+}

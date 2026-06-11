@@ -1,0 +1,11 @@
+{
+    "name": "Formiga-correição",
+    "events": ["seca"],
+    "hunt": "bando",
+    "overview": "Nenhum animal é grande demais quando milhões atacam juntos. A formiga-correição devora tudo em seu caminho com organização militar perfeita.",
+    "curiosities": [
+        "Suas colônias chegam a 2 milhões de indivíduos, formando enxames em leque que podem se estender por mais de 200 metros.",
+        "O ninho é feito de operárias vivas se agarrando umas às outras por ganchos nas patas, sem usar solo ou galhos.",
+        "Pássaros de ao menos quatro famílias diferentes seguem seus rastros para capturar os animais que fogem do enxame."
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "name": "Bagre",
+    "events": ["inundacao"],
+    "predators": [
+        "Crocodilo-do-nilo"
+    ],
+    "tips": [
+        "Vive no fundo de rios entre pedras e raízes. Predadores que dominam tanto a margem quanto as águas rasas o encontram com facilidade.",
+        "Ativo à noite perto das margens. Animais que ficam semiflutuantes e imóveis por horas são especialistas em capturá-lo."
+    ],
+    "poison": true
+}

@@ -1,0 +1,11 @@
+{
+    "name": "Minhoca",
+    "events": ["noite", "seca"],
+    "predators": [
+        "Aranha-golias"
+    ],
+    "tips": [
+        "Sai do solo quando chove. Predadores com pernas longas e sensíveis a vibração patrulham o chão e a encontram rápido.",
+        "Sem defesas, depende de ficar enterrada. Predadores que detectam movimento pelo toque a encontram mesmo no escuro."
+    ]
+}

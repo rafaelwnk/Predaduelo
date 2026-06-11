@@ -1,0 +1,15 @@
+{
+    "name": "Cobra",
+    "events": ["noite", "seca"],
+    "predators": [
+        "Cobra-real",
+        "Crocodilo-do-nilo",
+        "Aranha-golias"
+    ],
+    "tips": [
+        "Venenosa, mas há predadores que também rastejam e desenvolveram resistência ao seu veneno.",
+        "Perto da água é vulnerável a predadores que ficam imóveis por horas e atacam mais rápido que qualquer rastejo.",
+        "À noite no chão é presa de predadores com patas longas e sensíveis a qualquer vibração do solo."
+    ],
+    "poison": true
+}

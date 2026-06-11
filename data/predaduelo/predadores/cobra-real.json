@@ -1,0 +1,11 @@
+{
+    "name": "Cobra-real",
+    "events": ["noite", "seca"],
+    "hunt": "solo",
+    "overview": "A maior serpente venenosa do mundo. Especialista em caçar outras cobras, domina o chão da floresta com paciência e precisão.",
+    "curiosities": [
+        "A cobra-real pode erguer um terço do corpo e perseguir ameaças de pé, mantendo essa postura por longas distâncias.",
+        "Ao contrário de outros predadores, pode fixar dieta em uma única espécie de cobra e recusar qualquer outro alimento.",
+        "Seus ovos são guardados pela fêmea em ninho de folhas, que se torna extremamente agressiva com qualquer aproximação."
+    ]
+}
